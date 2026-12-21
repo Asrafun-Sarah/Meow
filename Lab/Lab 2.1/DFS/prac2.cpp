@@ -1,0 +1,42 @@
+#include<iostream>
+#include<stack>
+#include<vector>
+
+using namespace std ; 
+
+void DFS(vector<vector<int>>& adj , int start);
+int main(){
+    vector<vector<int>>adj(7);
+    adj[0]={1,2};
+    adj[1]={0,3,6};
+    adj[2]={0,3};
+    adj[3]={1,2,4,5};
+    adj[6]={1};
+    adj[4]={3};
+    adj[5]={3};
+
+    DFS(adj , 0 );
+    return 0 ;
+}
+void DFS(vector<vector<int>>& adj , int start){
+    int n = adj.size();
+    vector<bool>visited(n,false);
+    stack<int>s ; 
+    visited[start] = true ; 
+    s.push(start);
+
+    while(!s.empty()){
+        int current = s.top();
+        s.pop();
+
+        cout<<current<<" ";
+
+        for(int i = 0 ; i < adj[current].size() ; i++){
+            int neighbour = adj[current][i] ;
+            if(visited[neighbour]==false){
+                s.push(neighbour);
+                visited[neighbour]=true ; 
+            }
+        }
+    }
+}
