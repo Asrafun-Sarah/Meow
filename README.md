@@ -1,22 +1,33 @@
 # Code
 
-A personal programming repository containing competitive programming
-solutions, programming practice, and university lab work.
+A personal programming repository containing my competitive programming solutions, programming practice, university lab work, and projects.
 
 ## Repository Structure
 
-### CP
-Competitive programming practice, including Codeforces contests and regular problem solving. The LeetCode folder is reserved for future practice.
+### Competitive Programming
+- [Codeforces](CP/Code_Force/README.md) — Contest solutions and regular problem-solving practice.
+- [LeetCode](CP/LeetCode/README.md) — Reserved for algorithmic problem-solving practice.
 
-### Home_Projects
-Personal programming practice and small projects using C, C++,
-and Python.
+[Explore Competitive Programming](CP/README.md)
 
-### Lab
-University programming lab assignments, exercises, and projects.
+### Home Projects
+Personal programming exercises and projects organized by language.
 
-### Ruet_RAPL
-Programming practice and problem-solving work related to RUET RAPL.
+- [C Programming](Home_Projects/C/README.md)
+- [C++ Programming](Home_Projects/C++/README.md)
+- [Python Programming](Home_Projects/Python/README.md)
+
+[Explore Home Projects](Home_Projects/README.md)
+
+### Academic Lab Work
+University programming laboratory assignments, exercises, and implementations.
+
+[Explore Lab Work](Lab/README.md)
+
+### RUET RAPL
+Day-wise programming practice, learning materials, and problem-solving activities.
+
+[Explore RUET RAPL](Ruet_RAPL/README.md)
 
 ## Languages
 
@@ -26,5 +37,8 @@ Programming practice and problem-solving work related to RUET RAPL.
 
 ## Purpose
 
-This repository organizes my programming journey and keeps my
-practice solutions, academic work, and projects in one place.
+This repository serves as a centralized archive of my programming practice, academic work, and projects. It documents my progress in programming and provides an organized collection of solutions and learning materials.
+
+---
+
+*Continuously learning, practicing, and building.*
